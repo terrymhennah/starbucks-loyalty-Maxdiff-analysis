@@ -1,0 +1,25 @@
+var,level,n,pct
+Gender,Agender,1,0.1
+Gender,Female,881,56.1
+Gender,Male,668,42.5
+Gender,Non-binary,11,0.7
+Gender,Prefer not to say,7,0.4
+Gender,Prefer to self-describe,3,0.2
+Age Band,Under 18,14,0.9
+Age Band,18–24,65,4.1
+Age Band,25–34,224,14.2
+Age Band,35–44,330,21
+Age Band,45–54,324,20.6
+Age Band,55–64,336,21.4
+Age Band,65+,279,17.7
+Country,France,596,38.4
+Country,Germany,389,25
+Country,Italy,1,0.1
+Country,Netherlands,1,0.1
+Country,Poland,2,0.1
+Country,Spain,4,0.3
+Country,UK,561,36.1
+Starbucks Membership,Gold Member,163,12.3
+Starbucks Membership,Green Member,347,26.2
+Starbucks Membership,Non-Customer,295,22.2
+Starbucks Membership,Non-Member,521,39.3

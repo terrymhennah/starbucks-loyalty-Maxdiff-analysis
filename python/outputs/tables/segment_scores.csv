@@ -1,0 +1,540 @@
+segment_var,segment_val,attribute,n_best,n_worst,n_exposures,raw_bws,bws_pct,win_rate,loss_rate
+gender,Agender,Ability to convert points from other loyalty programmes,0,1,3,-1,-33.33333333333333,0.0,33.33333333333333
+gender,Agender,Chance to win travel experiences at higher membership levels,0,1,2,-1,-50.0,0.0,50.0
+gender,Agender,Create a shared account to combine points and rewards,1,1,5,0,0.0,20.0,20.0
+gender,Agender,Double points per purchase for higher membership levels,2,1,4,1,25.0,50.0,25.0
+gender,Agender,Earn and use points across multiple countries,2,0,5,2,40.0,40.0,0.0
+gender,Agender,Earn more points during special days or hours,1,1,4,0,0.0,25.0,25.0
+gender,Agender,Earn personalised badges based on your habits,1,0,3,1,33.33333333333333,33.33333333333333,0.0
+gender,Agender,Extra points when ordering with a reusable cup,0,1,3,-1,-33.33333333333333,0.0,33.33333333333333
+gender,Agender,Get exclusive merchandise on significant member milestones,2,0,3,2,66.66666666666666,66.66666666666666,0.0
+gender,Agender,Get extra points for referring friends and family,0,2,4,-2,-50.0,0.0,50.0
+gender,Agender,Get increasingly better birthday gifts at higher membership levels,0,2,4,-2,-50.0,0.0,50.0
+gender,Agender,Get surprise point boosts on purchases,1,0,2,1,50.0,50.0,0.0
+gender,Agender,"Occasional, exclusive offers for higher membership levels",2,1,3,1,33.33333333333333,66.66666666666666,33.33333333333333
+gender,Agender,Option to gift points to another member,0,1,3,-1,-33.33333333333333,0.0,33.33333333333333
+gender,Agender,Option to gift points to charities,0,1,3,-1,-33.33333333333333,0.0,33.33333333333333
+gender,Agender,Physical loyalty card for higher membership levels,1,0,2,1,50.0,50.0,0.0
+gender,Agender,Play in-app games to win points and prizes,1,0,3,1,33.33333333333333,33.33333333333333,0.0
+gender,Agender,Points that don't expire when you're an active member,1,0,3,1,33.33333333333333,33.33333333333333,0.0
+gender,Agender,Unlimited drink customisations one day per month,1,2,4,-1,-25.0,25.0,50.0
+gender,Agender,Use points for experiences with other companies,0,1,3,-1,-33.33333333333333,0.0,33.33333333333333
+gender,Agender,Use points on in-store experiences,1,0,2,1,50.0,50.0,0.0
+gender,Agender,Use points on member-exclusive products,0,2,3,-2,-66.66666666666666,0.0,66.66666666666666
+gender,Agender,Use points to unlock product discounts,1,0,2,1,50.0,50.0,0.0
+gender,Female,Ability to convert points from other loyalty programmes,357,407,1996,-50,-2.50501002004008,17.885771543086175,20.390781563126254
+gender,Female,Access to member-exclusive food and drink items,498,319,2012,179,8.896620278330019,24.75149105367793,15.854870775347912
+gender,Female,Chance to win travel experiences at higher membership levels,356,252,1353,104,7.686622320768663,26.31189948263119,18.625277161862527
+gender,Female,Choose your own challenges to earn rewards,102,176,671,-74,-11.028315946348734,15.201192250372578,26.229508196721312
+gender,Female,Create a shared account to combine points and rewards,663,771,3358,-108,-3.2162001191185228,19.743895175699823,22.960095294818345
+gender,Female,Double points per purchase for higher membership levels,630,431,2704,199,7.359467455621302,23.298816568047336,15.939349112426035
+gender,Female,Earn and use points across multiple countries,548,1056,3352,-508,-15.155131264916468,16.348448687350835,31.5035799522673
+gender,Female,Earn more points during special days or hours,554,489,2712,65,2.396755162241888,20.42772861356932,18.030973451327434
+gender,Female,Earn personalised badges based on your habits,243,669,2031,-426,-20.974889217134415,11.964549483013293,32.93943870014771
+gender,Female,Extra points when ordering with a reusable cup,627,282,2035,345,16.953316953316953,30.810810810810814,13.857493857493857
+gender,Female,Get exclusive merchandise on significant member milestones,420,373,2016,47,2.3313492063492065,20.833333333333336,18.501984126984127
+gender,Female,Get extra points for referring friends and family,406,634,2754,-228,-8.278867102396514,14.742193173565724,23.02106027596224
+gender,Female,Get increasingly better birthday gifts at higher membership levels,653,387,2663,266,9.988734509951183,24.521216672925274,14.53248216297409
+gender,Female,Get rewarded for trying new items,400,393,2027,7,0.3453379378391712,19.73359644795264,19.388258510113467
+gender,Female,Get surprise point boosts on purchases,401,133,1334,268,20.089955022488756,30.059970014992505,9.970014992503748
+gender,Female,"Occasional, exclusive offers for higher membership levels",319,346,2018,-27,-1.3379583746283448,15.807730426164518,17.145688800792865
+gender,Female,Option to gift points to another member,267,373,2005,-106,-5.286783042394015,13.316708229426432,18.60349127182045
+gender,Female,Option to gift points to charities,317,439,1999,-122,-6.103051525762881,15.857928964482241,21.96098049024512
+gender,Female,Physical loyalty card for higher membership levels,194,359,1349,-165,-12.23128243143069,14.381022979985175,26.612305411415864
+gender,Female,Play in-app games to win points and prizes,477,554,2012,-77,-3.8270377733598413,23.707753479125248,27.534791252485093
+gender,Female,Points that don't expire when you're an active member,734,253,2004,481,24.001996007984033,36.62674650698603,12.624750499001996
+gender,Female,Unlimited drink customisations one day per month,569,590,2711,-21,-0.7746219107340465,20.98856510512726,21.763187015861305
+gender,Female,Unlock more perks with higher membership levels,523,540,3352,-17,-0.5071599045346062,15.602625298329356,16.10978520286396
+gender,Female,Use points at other companies,187,351,1332,-164,-12.312312312312311,14.03903903903904,26.351351351351347
+gender,Female,Use points for experiences with other companies,328,494,2041,-166,-8.13326800587947,16.070553650171483,24.203821656050955
+gender,Female,Use points for personalised drink customisations,331,467,2009,-136,-6.769537083125933,16.47585863613738,23.245395719263314
+gender,Female,Use points on in-store experiences,239,148,1345,91,6.765799256505576,17.769516728624534,11.003717472118959
+gender,Female,Use points on member-exclusive products,362,280,2014,82,4.07149950347567,17.974180734856006,13.902681231380337
+gender,Female,Use points to unlock product discounts,404,143,1336,261,19.535928143712574,30.239520958083833,10.703592814371257
+gender,Male,Ability to convert points from other loyalty programmes,304,294,1535,10,0.6514657980456027,19.804560260586317,19.153094462540718
+gender,Male,Access to member-exclusive food and drink items,338,275,1549,63,4.0671400903808905,21.82052937378954,17.75338928340865
+gender,Male,Chance to win travel experiences at higher membership levels,285,198,1042,87,8.349328214971209,27.351247600767753,19.001919385796544
+gender,Male,Choose your own challenges to earn rewards,81,122,518,-41,-7.915057915057915,15.637065637065636,23.552123552123554
+gender,Male,Create a shared account to combine points and rewards,518,541,2579,-23,-0.8918185343156262,20.085304381543235,20.97712291585886
+gender,Male,Double points per purchase for higher membership levels,526,357,2076,169,8.140655105973025,25.337186897880535,17.196531791907514
+gender,Male,Earn and use points across multiple countries,497,676,2578,-179,-6.943366951124903,19.278510473235066,26.221877424359967
+gender,Male,Earn more points during special days or hours,453,368,2083,85,4.080652904464714,21.747479596735477,17.666826692270764
+gender,Male,Earn personalised badges based on your habits,237,436,1563,-199,-12.731925783749201,15.163147792706333,27.895073576455538
+gender,Male,Extra points when ordering with a reusable cup,375,254,1562,121,7.746478873239436,24.007682458386682,16.261203585147246
+gender,Male,Get exclusive merchandise on significant member milestones,269,296,1550,-27,-1.7419354838709675,17.35483870967742,19.096774193548388
+gender,Male,Get extra points for referring friends and family,397,495,2114,-98,-4.635761589403973,18.77956480605487,23.415326395458848
+gender,Male,Get increasingly better birthday gifts at higher membership levels,474,352,2047,122,5.9599413776257935,23.15583781143136,17.19589643380557
+gender,Male,Get rewarded for trying new items,269,283,1559,-14,-0.8980115458627326,17.25465041693393,18.152661962796664
+gender,Male,Get surprise point boosts on purchases,259,162,1027,97,9.444985394352482,25.219084712755595,15.774099318403115
+gender,Male,"Occasional, exclusive offers for higher membership levels",325,276,1556,49,3.1491002570694087,20.886889460154244,17.737789203084834
+gender,Male,Option to gift points to another member,206,308,1540,-102,-6.623376623376623,13.376623376623375,20.0
+gender,Male,Option to gift points to charities,282,393,1537,-111,-7.221860767729344,18.347430058555627,25.56929082628497
+gender,Male,Physical loyalty card for higher membership levels,164,200,1039,-36,-3.4648700673724733,15.784408084696825,19.249278152069298
+gender,Male,Play in-app games to win points and prizes,299,385,1549,-86,-5.551969012265978,19.30277598450613,24.85474499677211
+gender,Male,Points that don't expire when you're an active member,388,218,1539,170,11.046133853151396,25.21117608836907,14.165042235217673
+gender,Male,Unlimited drink customisations one day per month,421,460,2081,-39,-1.8740989908697743,20.230658337337818,22.10475732820759
+gender,Male,Unlock more perks with higher membership levels,463,476,2579,-13,-0.5040713454827452,17.952694842962387,18.456766188445133
+gender,Male,Use points at other companies,198,191,1024,7,0.68359375,19.3359375,18.65234375
+gender,Male,Use points for experiences with other companies,230,353,1571,-123,-7.829408020369192,14.64035646085296,22.46976448122215
+gender,Male,Use points for personalised drink customisations,283,350,1544,-67,-4.339378238341969,18.329015544041454,22.66839378238342
+gender,Male,Use points on in-store experiences,216,171,1034,45,4.352030947775629,20.889748549323016,16.53771760154739
+gender,Male,Use points on member-exclusive products,303,256,1552,47,3.0283505154639174,19.52319587628866,16.49484536082474
+gender,Male,Use points to unlock product discounts,251,164,1028,87,8.463035019455253,24.41634241245136,15.953307392996107
+gender,Non-binary,Ability to convert points from other loyalty programmes,9,4,27,5,18.51851851851852,33.33333333333333,14.814814814814813
+gender,Non-binary,Access to member-exclusive food and drink items,7,7,27,0,0.0,25.925925925925924,25.925925925925924
+gender,Non-binary,Chance to win travel experiences at higher membership levels,6,3,18,3,16.666666666666664,33.33333333333333,16.666666666666664
+gender,Non-binary,Choose your own challenges to earn rewards,2,3,9,-1,-11.11111111111111,22.22222222222222,33.33333333333333
+gender,Non-binary,Create a shared account to combine points and rewards,6,8,45,-2,-4.444444444444445,13.333333333333334,17.77777777777778
+gender,Non-binary,Double points per purchase for higher membership levels,5,8,36,-3,-8.333333333333332,13.88888888888889,22.22222222222222
+gender,Non-binary,Earn and use points across multiple countries,12,9,45,3,6.666666666666667,26.666666666666668,20.0
+gender,Non-binary,Earn more points during special days or hours,11,5,36,6,16.666666666666664,30.555555555555557,13.88888888888889
+gender,Non-binary,Earn personalised badges based on your habits,6,5,27,1,3.7037037037037033,22.22222222222222,18.51851851851852
+gender,Non-binary,Extra points when ordering with a reusable cup,5,4,27,1,3.7037037037037033,18.51851851851852,14.814814814814813
+gender,Non-binary,Get exclusive merchandise on significant member milestones,4,9,27,-5,-18.51851851851852,14.814814814814813,33.33333333333333
+gender,Non-binary,Get extra points for referring friends and family,5,8,36,-3,-8.333333333333332,13.88888888888889,22.22222222222222
+gender,Non-binary,Get increasingly better birthday gifts at higher membership levels,5,14,36,-9,-25.0,13.88888888888889,38.88888888888889
+gender,Non-binary,Get rewarded for trying new items,4,6,27,-2,-7.4074074074074066,14.814814814814813,22.22222222222222
+gender,Non-binary,Get surprise point boosts on purchases,4,2,18,2,11.11111111111111,22.22222222222222,11.11111111111111
+gender,Non-binary,"Occasional, exclusive offers for higher membership levels",3,9,27,-6,-22.22222222222222,11.11111111111111,33.33333333333333
+gender,Non-binary,Option to gift points to another member,6,3,27,3,11.11111111111111,22.22222222222222,11.11111111111111
+gender,Non-binary,Option to gift points to charities,8,10,27,-2,-7.4074074074074066,29.629629629629626,37.03703703703704
+gender,Non-binary,Physical loyalty card for higher membership levels,1,5,18,-4,-22.22222222222222,5.555555555555555,27.77777777777778
+gender,Non-binary,Play in-app games to win points and prizes,7,3,27,4,14.814814814814813,25.925925925925924,11.11111111111111
+gender,Non-binary,Points that don't expire when you're an active member,8,3,27,5,18.51851851851852,29.629629629629626,11.11111111111111
+gender,Non-binary,Unlimited drink customisations one day per month,10,3,36,7,19.444444444444446,27.77777777777778,8.333333333333332
+gender,Non-binary,Unlock more perks with higher membership levels,4,9,45,-5,-11.11111111111111,8.88888888888889,20.0
+gender,Non-binary,Use points at other companies,2,3,18,-1,-5.555555555555555,11.11111111111111,16.666666666666664
+gender,Non-binary,Use points for experiences with other companies,3,4,27,-1,-3.7037037037037033,11.11111111111111,14.814814814814813
+gender,Non-binary,Use points for personalised drink customisations,6,4,27,2,7.4074074074074066,22.22222222222222,14.814814814814813
+gender,Non-binary,Use points on in-store experiences,4,4,18,0,0.0,22.22222222222222,22.22222222222222
+gender,Non-binary,Use points on member-exclusive products,7,5,27,2,7.4074074074074066,25.925925925925924,18.51851851851852
+gender,Non-binary,Use points to unlock product discounts,2,2,18,0,0.0,11.11111111111111,11.11111111111111
+gender,Prefer not to say,Ability to convert points from other loyalty programmes,1,1,6,0,0.0,16.666666666666664,16.666666666666664
+gender,Prefer not to say,Access to member-exclusive food and drink items,3,1,6,2,33.33333333333333,50.0,16.666666666666664
+gender,Prefer not to say,Chance to win travel experiences at higher membership levels,1,1,4,0,0.0,25.0,25.0
+gender,Prefer not to say,Create a shared account to combine points and rewards,3,3,10,0,0.0,30.0,30.0
+gender,Prefer not to say,Double points per purchase for higher membership levels,1,2,9,-1,-11.11111111111111,11.11111111111111,22.22222222222222
+gender,Prefer not to say,Earn and use points across multiple countries,0,7,10,-7,-70.0,0.0,70.0
+gender,Prefer not to say,Earn more points during special days or hours,1,2,9,-1,-11.11111111111111,11.11111111111111,22.22222222222222
+gender,Prefer not to say,Earn personalised badges based on your habits,1,3,6,-2,-33.33333333333333,16.666666666666664,50.0
+gender,Prefer not to say,Extra points when ordering with a reusable cup,4,0,7,4,57.14285714285714,57.14285714285714,0.0
+gender,Prefer not to say,Get extra points for referring friends and family,2,1,9,1,11.11111111111111,22.22222222222222,11.11111111111111
+gender,Prefer not to say,Get increasingly better birthday gifts at higher membership levels,0,1,8,-1,-12.5,0.0,12.5
+gender,Prefer not to say,Get rewarded for trying new items,3,0,6,3,50.0,50.0,0.0
+gender,Prefer not to say,Get surprise point boosts on purchases,1,1,4,0,0.0,25.0,25.0
+gender,Prefer not to say,"Occasional, exclusive offers for higher membership levels",1,1,6,0,0.0,16.666666666666664,16.666666666666664
+gender,Prefer not to say,Option to gift points to another member,0,1,6,-1,-16.666666666666664,0.0,16.666666666666664
+gender,Prefer not to say,Option to gift points to charities,2,0,6,2,33.33333333333333,33.33333333333333,0.0
+gender,Prefer not to say,Physical loyalty card for higher membership levels,1,0,4,1,25.0,25.0,0.0
+gender,Prefer not to say,Play in-app games to win points and prizes,1,2,6,-1,-16.666666666666664,16.666666666666664,33.33333333333333
+gender,Prefer not to say,Points that don't expire when you're an active member,3,0,6,3,50.0,50.0,0.0
+gender,Prefer not to say,Unlimited drink customisations one day per month,2,1,9,1,11.11111111111111,22.22222222222222,11.11111111111111
+gender,Prefer not to say,Unlock more perks with higher membership levels,2,1,10,1,10.0,20.0,10.0
+gender,Prefer not to say,Use points at other companies,1,2,4,-1,-25.0,25.0,50.0
+gender,Prefer not to say,Use points for experiences with other companies,1,2,6,-1,-16.666666666666664,16.666666666666664,33.33333333333333
+gender,Prefer not to say,Use points for personalised drink customisations,0,2,6,-2,-33.33333333333333,0.0,33.33333333333333
+gender,Prefer not to say,Use points on member-exclusive products,0,2,6,-2,-33.33333333333333,0.0,33.33333333333333
+gender,Prefer not to say,Use points to unlock product discounts,2,0,4,2,50.0,50.0,0.0
+gender,Prefer to self-describe,Ability to convert points from other loyalty programmes,2,3,6,-1,-16.666666666666664,33.33333333333333,50.0
+gender,Prefer to self-describe,Access to member-exclusive food and drink items,1,2,6,-1,-16.666666666666664,16.666666666666664,33.33333333333333
+gender,Prefer to self-describe,Chance to win travel experiences at higher membership levels,0,3,4,-3,-75.0,0.0,75.0
+gender,Prefer to self-describe,Choose your own challenges to earn rewards,0,1,2,-1,-50.0,0.0,50.0
+gender,Prefer to self-describe,Create a shared account to combine points and rewards,2,1,10,1,10.0,20.0,10.0
+gender,Prefer to self-describe,Double points per purchase for higher membership levels,0,3,8,-3,-37.5,0.0,37.5
+gender,Prefer to self-describe,Earn and use points across multiple countries,1,5,10,-4,-40.0,10.0,50.0
+gender,Prefer to self-describe,Earn more points during special days or hours,1,0,8,1,12.5,12.5,0.0
+gender,Prefer to self-describe,Earn personalised badges based on your habits,1,1,6,0,0.0,16.666666666666664,16.666666666666664
+gender,Prefer to self-describe,Extra points when ordering with a reusable cup,5,0,6,5,83.33333333333334,83.33333333333334,0.0
+gender,Prefer to self-describe,Get exclusive merchandise on significant member milestones,1,0,6,1,16.666666666666664,16.666666666666664,0.0
+gender,Prefer to self-describe,Get increasingly better birthday gifts at higher membership levels,1,4,8,-3,-37.5,12.5,50.0
+gender,Prefer to self-describe,Get rewarded for trying new items,1,0,6,1,16.666666666666664,16.666666666666664,0.0
+gender,Prefer to self-describe,Get surprise point boosts on purchases,2,0,4,2,50.0,50.0,0.0
+gender,Prefer to self-describe,"Occasional, exclusive offers for higher membership levels",1,2,6,-1,-16.666666666666664,16.666666666666664,33.33333333333333
+gender,Prefer to self-describe,Option to gift points to another member,3,3,6,0,0.0,50.0,50.0
+gender,Prefer to self-describe,Option to gift points to charities,2,1,6,1,16.666666666666664,33.33333333333333,16.666666666666664
+gender,Prefer to self-describe,Physical loyalty card for higher membership levels,0,1,4,-1,-25.0,0.0,25.0
+gender,Prefer to self-describe,Play in-app games to win points and prizes,1,0,6,1,16.666666666666664,16.666666666666664,0.0
+gender,Prefer to self-describe,Unlimited drink customisations one day per month,1,3,8,-2,-25.0,12.5,37.5
+gender,Prefer to self-describe,Unlock more perks with higher membership levels,1,3,10,-2,-20.0,10.0,30.0
+gender,Prefer to self-describe,Use points at other companies,1,0,4,1,25.0,25.0,0.0
+gender,Prefer to self-describe,Use points for experiences with other companies,3,0,6,3,50.0,50.0,0.0
+gender,Prefer to self-describe,Use points for personalised drink customisations,1,0,6,1,16.666666666666664,16.666666666666664,0.0
+gender,Prefer to self-describe,Use points on in-store experiences,1,0,4,1,25.0,25.0,0.0
+gender,Prefer to self-describe,Use points to unlock product discounts,3,0,4,3,75.0,75.0,0.0
+age_band,18–24,Ability to convert points from other loyalty programmes,43,24,156,19,12.179487179487179,27.564102564102566,15.384615384615385
+age_band,18–24,Access to member-exclusive food and drink items,41,33,158,8,5.063291139240507,25.949367088607595,20.88607594936709
+age_band,18–24,Chance to win travel experiences at higher membership levels,36,26,106,10,9.433962264150944,33.9622641509434,24.528301886792452
+age_band,18–24,Choose your own challenges to earn rewards,5,14,52,-9,-17.307692307692307,9.615384615384617,26.923076923076923
+age_band,18–24,Create a shared account to combine points and rewards,51,48,262,3,1.1450381679389312,19.46564885496183,18.3206106870229
+age_band,18–24,Double points per purchase for higher membership levels,36,52,211,-16,-7.5829383886255926,17.061611374407583,24.644549763033176
+age_band,18–24,Earn and use points across multiple countries,57,49,262,8,3.0534351145038165,21.755725190839694,18.702290076335878
+age_band,18–24,Earn more points during special days or hours,34,43,213,-9,-4.225352112676056,15.96244131455399,20.187793427230048
+age_band,18–24,Earn personalised badges based on your habits,23,53,159,-30,-18.867924528301888,14.465408805031446,33.33333333333333
+age_band,18–24,Extra points when ordering with a reusable cup,28,34,159,-6,-3.7735849056603774,17.61006289308176,21.38364779874214
+age_band,18–24,Get exclusive merchandise on significant member milestones,42,41,158,1,0.6329113924050633,26.582278481012654,25.949367088607595
+age_band,18–24,Get extra points for referring friends and family,41,40,216,1,0.4629629629629629,18.98148148148148,18.51851851851852
+age_band,18–24,Get increasingly better birthday gifts at higher membership levels,64,44,208,20,9.615384615384617,30.76923076923077,21.153846153846153
+age_band,18–24,Get rewarded for trying new items,28,24,158,4,2.5316455696202533,17.72151898734177,15.18987341772152
+age_band,18–24,Get surprise point boosts on purchases,17,19,104,-2,-1.9230769230769231,16.346153846153847,18.269230769230766
+age_band,18–24,"Occasional, exclusive offers for higher membership levels",37,38,158,-1,-0.6329113924050633,23.417721518987342,24.050632911392405
+age_band,18–24,Option to gift points to another member,28,24,157,4,2.547770700636943,17.8343949044586,15.286624203821656
+age_band,18–24,Option to gift points to charities,26,23,156,3,1.9230769230769231,16.666666666666664,14.743589743589745
+age_band,18–24,Physical loyalty card for higher membership levels,11,25,106,-14,-13.20754716981132,10.377358490566039,23.58490566037736
+age_band,18–24,Play in-app games to win points and prizes,34,35,157,-1,-0.6369426751592357,21.656050955414013,22.29299363057325
+age_band,18–24,Points that don't expire when you're an active member,32,16,157,16,10.191082802547772,20.382165605095544,10.191082802547772
+age_band,18–24,Unlimited drink customisations one day per month,48,39,212,9,4.245283018867925,22.641509433962266,18.39622641509434
+age_band,18–24,Unlock more perks with higher membership levels,55,60,263,-5,-1.9011406844106464,20.912547528517113,22.813688212927758
+age_band,18–24,Use points at other companies,14,20,104,-6,-5.769230769230769,13.461538461538462,19.230769230769234
+age_band,18–24,Use points for experiences with other companies,14,27,160,-13,-8.125,8.75,16.875
+age_band,18–24,Use points for personalised drink customisations,25,40,157,-15,-9.554140127388536,15.92356687898089,25.477707006369428
+age_band,18–24,Use points on in-store experiences,27,9,105,18,17.142857142857142,25.71428571428571,8.571428571428571
+age_band,18–24,Use points on member-exclusive products,21,30,157,-9,-5.7324840764331215,13.375796178343949,19.10828025477707
+age_band,18–24,Use points to unlock product discounts,29,17,104,12,11.538461538461538,27.884615384615387,16.346153846153847
+age_band,25–34,Ability to convert points from other loyalty programmes,129,102,559,27,4.83005366726297,23.076923076923077,18.246869409660107
+age_band,25–34,Access to member-exclusive food and drink items,117,124,563,-7,-1.2433392539964476,20.781527531083483,22.02486678507993
+age_band,25–34,Chance to win travel experiences at higher membership levels,117,69,379,48,12.66490765171504,30.87071240105541,18.20580474934037
+age_band,25–34,Choose your own challenges to earn rewards,26,53,188,-27,-14.361702127659576,13.829787234042554,28.191489361702125
+age_band,25–34,Create a shared account to combine points and rewards,198,232,940,-34,-3.6170212765957444,21.06382978723404,24.680851063829788
+age_band,25–34,Double points per purchase for higher membership levels,172,111,756,61,8.068783068783068,22.75132275132275,14.682539682539684
+age_band,25–34,Earn and use points across multiple countries,183,223,937,-40,-4.268943436499466,19.530416221985057,23.799359658484526
+age_band,25–34,Earn more points during special days or hours,163,149,759,14,1.844532279314888,21.47562582345191,19.63109354413702
+age_band,25–34,Earn personalised badges based on your habits,73,170,570,-97,-17.017543859649123,12.80701754385965,29.82456140350877
+age_band,25–34,Extra points when ordering with a reusable cup,127,96,568,31,5.457746478873239,22.359154929577464,16.901408450704224
+age_band,25–34,Get exclusive merchandise on significant member milestones,112,116,565,-4,-0.7079646017699115,19.82300884955752,20.530973451327434
+age_band,25–34,Get extra points for referring friends and family,117,166,772,-49,-6.347150259067358,15.155440414507773,21.502590673575128
+age_band,25–34,Get increasingly better birthday gifts at higher membership levels,185,132,744,53,7.123655913978495,24.865591397849464,17.741935483870968
+age_band,25–34,Get rewarded for trying new items,105,102,568,3,0.528169014084507,18.485915492957748,17.95774647887324
+age_band,25–34,Get surprise point boosts on purchases,94,46,374,48,12.834224598930483,25.13368983957219,12.299465240641712
+age_band,25–34,"Occasional, exclusive offers for higher membership levels",112,86,565,26,4.601769911504425,19.82300884955752,15.221238938053098
+age_band,25–34,Option to gift points to another member,72,123,561,-51,-9.090909090909092,12.834224598930483,21.92513368983957
+age_band,25–34,Option to gift points to charities,86,145,558,-59,-10.57347670250896,15.412186379928317,25.985663082437277
+age_band,25–34,Physical loyalty card for higher membership levels,51,109,378,-58,-15.343915343915343,13.492063492063492,28.835978835978835
+age_band,25–34,Play in-app games to win points and prizes,156,114,563,42,7.460035523978685,27.708703374777976,20.24866785079929
+age_band,25–34,Points that don't expire when you're an active member,142,77,561,65,11.58645276292335,25.311942959001783,13.725490196078432
+age_band,25–34,Unlimited drink customisations one day per month,148,184,759,-36,-4.743083003952568,19.499341238471672,24.242424242424242
+age_band,25–34,Unlock more perks with higher membership levels,174,149,937,25,2.6680896478121667,18.56990394877268,15.901814300960512
+age_band,25–34,Use points at other companies,58,90,372,-32,-8.60215053763441,15.591397849462366,24.193548387096776
+age_band,25–34,Use points for experiences with other companies,89,116,571,-27,-4.728546409807356,15.586690017513135,20.31523642732049
+age_band,25–34,Use points for personalised drink customisations,103,129,563,-26,-4.618117229129663,18.29484902309059,22.912966252220247
+age_band,25–34,Use points on in-store experiences,77,49,377,28,7.427055702917771,20.424403183023873,12.9973474801061
+age_band,25–34,Use points on member-exclusive products,97,84,564,13,2.304964539007092,17.19858156028369,14.893617021276595
+age_band,25–34,Use points to unlock product discounts,106,43,374,63,16.844919786096256,28.342245989304814,11.497326203208557
+age_band,35–44,Ability to convert points from other loyalty programmes,138,148,811,-10,-1.2330456226880395,17.016029593094945,18.249075215782984
+age_band,35–44,Access to member-exclusive food and drink items,184,126,819,58,7.0818070818070815,22.46642246642247,15.384615384615385
+age_band,35–44,Chance to win travel experiences at higher membership levels,149,89,550,60,10.909090909090908,27.090909090909093,16.18181818181818
+age_band,35–44,Choose your own challenges to earn rewards,47,74,273,-27,-9.89010989010989,17.216117216117215,27.106227106227106
+age_band,35–44,Create a shared account to combine points and rewards,270,305,1365,-35,-2.564102564102564,19.78021978021978,22.344322344322347
+age_band,35–44,Double points per purchase for higher membership levels,283,176,1099,107,9.736123748862601,25.75068243858053,16.014558689717926
+age_band,35–44,Earn and use points across multiple countries,270,376,1364,-106,-7.771260997067449,19.794721407624632,27.56598240469208
+age_band,35–44,Earn more points during special days or hours,207,202,1102,5,0.4537205081669692,18.784029038112525,18.330308529945555
+age_band,35–44,Earn personalised badges based on your habits,123,255,827,-132,-15.961305925030231,14.873035066505441,30.83434099153567
+age_band,35–44,Extra points when ordering with a reusable cup,241,115,826,126,15.254237288135593,29.176755447941886,13.922518159806296
+age_band,35–44,Get exclusive merchandise on significant member milestones,166,155,821,11,1.3398294762484775,20.219244823386116,18.879415347137638
+age_band,35–44,Get extra points for referring friends and family,182,274,1119,-92,-8.221626452189454,16.264521894548704,24.486148346738158
+age_band,35–44,Get increasingly better birthday gifts at higher membership levels,260,161,1083,99,9.141274238227147,24.007386888273317,14.866112650046167
+age_band,35–44,Get rewarded for trying new items,147,163,824,-16,-1.9417475728155338,17.83980582524272,19.781553398058254
+age_band,35–44,Get surprise point boosts on purchases,165,68,542,97,17.89667896678967,30.44280442804428,12.546125461254611
+age_band,35–44,"Occasional, exclusive offers for higher membership levels",141,159,819,-18,-2.197802197802198,17.216117216117215,19.413919413919416
+age_band,35–44,Option to gift points to another member,119,142,817,-23,-2.8151774785801713,14.56548347613219,17.38066095471236
+age_band,35–44,Option to gift points to charities,128,225,813,-97,-11.931119311193111,15.744157441574416,27.67527675276753
+age_band,35–44,Physical loyalty card for higher membership levels,65,150,549,-85,-15.482695810564662,11.839708561020036,27.322404371584703
+age_band,35–44,Play in-app games to win points and prizes,181,189,819,-8,-0.9768009768009768,22.1001221001221,23.076923076923077
+age_band,35–44,Points that don't expire when you're an active member,264,129,816,135,16.544117647058822,32.35294117647059,15.808823529411764
+age_band,35–44,Unlimited drink customisations one day per month,211,257,1103,-46,-4.170444242973708,19.12964641885766,23.30009066183137
+age_band,35–44,Unlock more perks with higher membership levels,248,221,1364,27,1.9794721407624634,18.181818181818183,16.20234604105572
+age_band,35–44,Use points at other companies,95,112,542,-17,-3.136531365313653,17.52767527675277,20.66420664206642
+age_band,35–44,Use points for experiences with other companies,117,193,829,-76,-9.16767189384801,14.11338962605549,23.2810615199035
+age_band,35–44,Use points for personalised drink customisations,124,195,817,-71,-8.69033047735618,15.177478580171359,23.867809057527538
+age_band,35–44,Use points on in-store experiences,91,72,548,19,3.4671532846715327,16.605839416058394,13.138686131386862
+age_band,35–44,Use points on member-exclusive products,142,130,820,12,1.4634146341463417,17.317073170731707,15.853658536585366
+age_band,35–44,Use points to unlock product discounts,167,64,544,103,18.933823529411764,30.698529411764707,11.76470588235294
+age_band,45–54,Ability to convert points from other loyalty programmes,147,152,784,-5,-0.6377551020408163,18.75,19.387755102040817
+age_band,45–54,Access to member-exclusive food and drink items,182,129,788,53,6.725888324873096,23.096446700507613,16.370558375634516
+age_band,45–54,Chance to win travel experiences at higher membership levels,132,108,528,24,4.545454545454546,25.0,20.454545454545457
+age_band,45–54,Choose your own challenges to earn rewards,44,54,263,-10,-3.802281368821293,16.730038022813687,20.53231939163498
+age_band,45–54,Create a shared account to combine points and rewards,262,283,1314,-21,-1.5981735159817352,19.93911719939117,21.537290715372905
+age_band,45–54,Double points per purchase for higher membership levels,273,177,1055,96,9.09952606635071,25.876777251184834,16.777251184834125
+age_band,45–54,Earn and use points across multiple countries,217,397,1314,-180,-13.698630136986301,16.514459665144596,30.2130898021309
+age_band,45–54,Earn more points during special days or hours,223,176,1056,47,4.450757575757576,21.117424242424242,16.666666666666664
+age_band,45–54,Earn personalised badges based on your habits,119,230,791,-111,-14.032869785082175,15.04424778761062,29.077117572692796
+age_band,45–54,Extra points when ordering with a reusable cup,219,126,793,93,11.727616645649434,27.616645649432535,15.889029003783103
+age_band,45–54,Get exclusive merchandise on significant member milestones,144,143,788,1,0.12690355329949238,18.274111675126903,18.14720812182741
+age_band,45–54,Get extra points for referring friends and family,173,284,1066,-111,-10.412757973733584,16.22889305816135,26.641651031894938
+age_band,45–54,Get increasingly better birthday gifts at higher membership levels,244,177,1046,67,6.405353728489484,23.32695984703633,16.921606118546844
+age_band,45–54,Get rewarded for trying new items,148,141,792,7,0.8838383838383838,18.68686868686869,17.803030303030305
+age_band,45–54,Get surprise point boosts on purchases,140,69,524,71,13.549618320610687,26.717557251908396,13.16793893129771
+age_band,45–54,"Occasional, exclusive offers for higher membership levels",142,139,789,3,0.38022813688212925,17.99746514575412,17.61723700887199
+age_band,45–54,Option to gift points to another member,96,149,785,-53,-6.751592356687898,12.229299363057326,18.980891719745223
+age_band,45–54,Option to gift points to charities,110,189,785,-79,-10.063694267515924,14.012738853503185,24.076433121019107
+age_band,45–54,Physical loyalty card for higher membership levels,96,118,527,-22,-4.174573055028463,18.216318785578746,22.39089184060721
+age_band,45–54,Play in-app games to win points and prizes,191,207,788,-16,-2.030456852791878,24.238578680203045,26.269035532994923
+age_band,45–54,Points that don't expire when you're an active member,254,80,785,174,22.1656050955414,32.35668789808917,10.191082802547772
+age_band,45–54,Unlimited drink customisations one day per month,225,212,1056,13,1.231060606060606,21.306818181818183,20.075757575757574
+age_band,45–54,Unlock more perks with higher membership levels,196,245,1312,-49,-3.7347560975609753,14.939024390243901,18.673780487804876
+age_band,45–54,Use points at other companies,88,104,523,-16,-3.0592734225621414,16.826003824091778,19.88527724665392
+age_band,45–54,Use points for experiences with other companies,148,162,795,-14,-1.7610062893081762,18.61635220125786,20.37735849056604
+age_band,45–54,Use points for personalised drink customisations,157,196,786,-39,-4.961832061068702,19.974554707379134,24.93638676844784
+age_band,45–54,Use points on in-store experiences,90,91,525,-1,-0.19047619047619047,17.142857142857142,17.333333333333336
+age_band,45–54,Use points on member-exclusive products,133,122,788,11,1.3959390862944163,16.878172588832488,15.48223350253807
+age_band,45–54,Use points to unlock product discounts,141,73,524,68,12.977099236641221,26.908396946564885,13.931297709923665
+age_band,55–64,Ability to convert points from other loyalty programmes,134,172,741,-38,-5.128205128205128,18.083670715249664,23.21187584345479
+age_band,55–64,Access to member-exclusive food and drink items,181,114,748,67,8.957219251336898,24.197860962566846,15.240641711229946
+age_band,55–64,Chance to win travel experiences at higher membership levels,131,98,505,33,6.534653465346535,25.940594059405942,19.405940594059405
+age_band,55–64,Choose your own challenges to earn rewards,36,60,249,-24,-9.63855421686747,14.457831325301203,24.096385542168676
+age_band,55–64,Create a shared account to combine points and rewards,231,265,1248,-34,-2.7243589743589745,18.509615384615387,21.233974358974358
+age_band,55–64,Double points per purchase for higher membership levels,233,173,1006,60,5.964214711729622,23.1610337972167,17.19681908548708
+age_band,55–64,Earn and use points across multiple countries,195,409,1247,-214,-17.161186848436248,15.637530072173217,32.79871692060946
+age_band,55–64,Earn more points during special days or hours,229,170,1010,59,5.841584158415842,22.673267326732674,16.831683168316832
+age_band,55–64,Earn personalised badges based on your habits,78,247,755,-169,-22.3841059602649,10.331125827814569,32.71523178807947
+age_band,55–64,Extra points when ordering with a reusable cup,236,96,760,140,18.421052631578945,31.05263157894737,12.631578947368421
+age_band,55–64,Get exclusive merchandise on significant member milestones,158,126,749,32,4.2723631508678235,21.09479305740988,16.822429906542055
+age_band,55–64,Get extra points for referring friends and family,168,225,1026,-57,-5.555555555555555,16.374269005847953,21.929824561403507
+age_band,55–64,Get increasingly better birthday gifts at higher membership levels,222,149,990,73,7.373737373737374,22.424242424242426,15.05050505050505
+age_band,55–64,Get rewarded for trying new items,145,140,753,5,0.6640106241699867,19.256308100929616,18.59229747675963
+age_band,55–64,Get surprise point boosts on purchases,156,52,496,104,20.967741935483872,31.451612903225808,10.483870967741936
+age_band,55–64,"Occasional, exclusive offers for higher membership levels",117,130,753,-13,-1.7264276228419653,15.53784860557769,17.264276228419657
+age_band,55–64,Option to gift points to another member,93,151,743,-58,-7.806191117092867,12.516823687752353,20.323014804845222
+age_band,55–64,Option to gift points to charities,138,156,745,-18,-2.4161073825503356,18.523489932885905,20.93959731543624
+age_band,55–64,Physical loyalty card for higher membership levels,72,112,502,-40,-7.968127490039841,14.342629482071715,22.31075697211155
+age_band,55–64,Play in-app games to win points and prizes,151,232,749,-81,-10.814419225634179,20.160213618157545,30.97463284379172
+age_band,55–64,Points that don't expire when you're an active member,260,100,742,160,21.563342318059302,35.04043126684636,13.477088948787062
+age_band,55–64,Unlimited drink customisations one day per month,225,197,1008,28,2.7777777777777777,22.321428571428573,19.543650793650794
+age_band,55–64,Unlock more perks with higher membership levels,175,220,1246,-45,-3.611556982343499,14.04494382022472,17.656500802568218
+age_band,55–64,Use points at other companies,85,127,495,-42,-8.484848484848486,17.17171717171717,25.656565656565654
+age_band,55–64,Use points for experiences with other companies,122,206,762,-84,-11.023622047244094,16.010498687664043,27.034120734908136
+age_band,55–64,Use points for personalised drink customisations,129,150,745,-21,-2.8187919463087248,17.315436241610737,20.13422818791946
+age_band,55–64,Use points on in-store experiences,107,62,499,45,9.01803607214429,21.442885771543086,12.424849699398797
+age_band,55–64,Use points on member-exclusive products,166,101,748,65,8.689839572192513,22.192513368983956,13.502673796791445
+age_band,55–64,Use points to unlock product discounts,130,63,495,67,13.535353535353536,26.262626262626267,12.727272727272727
+age_band,65+,Ability to convert points from other loyalty programmes,82,112,522,-30,-5.747126436781609,15.708812260536398,21.455938697318008
+age_band,65+,Access to member-exclusive food and drink items,142,78,527,64,12.144212523719165,26.944971537001898,14.800759013282732
+age_band,65+,Chance to win travel experiences at higher membership levels,83,68,355,15,4.225352112676056,23.380281690140844,19.154929577464788
+age_band,65+,Choose your own challenges to earn rewards,27,47,178,-20,-11.235955056179774,15.168539325842698,26.40449438202247
+age_band,65+,Create a shared account to combine points and rewards,181,192,878,-11,-1.2528473804100226,20.615034168564918,21.867881548974943
+age_band,65+,Double points per purchase for higher membership levels,167,113,710,54,7.605633802816901,23.52112676056338,15.91549295774648
+age_band,65+,Earn and use points across multiple countries,138,299,876,-161,-18.378995433789953,15.753424657534246,34.1324200913242
+age_band,65+,Earn more points during special days or hours,165,125,712,40,5.617977528089887,23.174157303370787,17.5561797752809
+age_band,65+,Earn personalised badges based on your habits,73,159,534,-86,-16.10486891385768,13.670411985018728,29.775280898876407
+age_band,65+,Extra points when ordering with a reusable cup,165,74,534,91,17.04119850187266,30.89887640449438,13.857677902621724
+age_band,65+,Get exclusive merchandise on significant member milestones,74,97,527,-23,-4.364326375711575,14.041745730550284,18.40607210626186
+age_band,65+,Get extra points for referring friends and family,129,151,726,-22,-3.0303030303030303,17.768595041322314,20.798898071625345
+age_band,65+,Get increasingly better birthday gifts at higher membership levels,158,97,695,61,8.776978417266188,22.73381294964029,13.956834532374101
+age_band,65+,Get rewarded for trying new items,104,112,533,-8,-1.5009380863039399,19.51219512195122,21.013133208255162
+age_band,65+,Get surprise point boosts on purchases,96,44,349,52,14.899713467048711,27.507163323782237,12.607449856733524
+age_band,65+,"Occasional, exclusive offers for higher membership levels",102,83,532,19,3.571428571428571,19.172932330827066,15.601503759398497
+age_band,65+,Option to gift points to another member,74,100,524,-26,-4.961832061068702,14.122137404580155,19.083969465648856
+age_band,65+,Option to gift points to charities,123,106,521,17,3.262955854126679,23.608445297504797,20.34548944337812
+age_band,65+,Physical loyalty card for higher membership levels,66,51,354,15,4.23728813559322,18.64406779661017,14.40677966101695
+age_band,65+,Play in-app games to win points and prizes,73,167,527,-94,-17.836812144212523,13.851992409867172,31.688804554079695
+age_band,65+,Points that don't expire when you're an active member,182,72,524,110,20.99236641221374,34.73282442748092,13.740458015267176
+age_band,65+,Unlimited drink customisations one day per month,147,170,711,-23,-3.2348804500703237,20.675105485232066,23.90998593530239
+age_band,65+,Unlock more perks with higher membership levels,145,134,879,11,1.2514220705346986,16.496018202502842,15.244596131968146
+age_band,65+,Use points at other companies,49,94,348,-45,-12.931034482758621,14.080459770114942,27.011494252873565
+age_band,65+,Use points for experiences with other companies,75,150,537,-75,-13.966480446927374,13.966480446927374,27.932960893854748
+age_band,65+,Use points for personalised drink customisations,83,113,527,-30,-5.692599620493358,15.749525616698293,21.44212523719165
+age_band,65+,Use points on in-store experiences,69,40,353,29,8.21529745042493,19.54674220963173,11.3314447592068
+age_band,65+,Use points on member-exclusive products,113,78,531,35,6.591337099811676,21.28060263653484,14.689265536723164
+age_band,65+,Use points to unlock product discounts,90,49,351,41,11.68091168091168,25.64102564102564,13.96011396011396
+country,France,Ability to convert points from other loyalty programmes,271,277,1322,-6,-0.45385779122541603,20.499243570347957,20.953101361573374
+country,France,Access to member-exclusive food and drink items,326,238,1328,88,6.626506024096386,24.548192771084338,17.92168674698795
+country,France,Chance to win travel experiences at higher membership levels,230,190,889,40,4.499437570303712,25.871766029246345,21.372328458942633
+country,France,Choose your own challenges to earn rewards,73,103,444,-30,-6.756756756756757,16.441441441441444,23.1981981981982
+country,France,Create a shared account to combine points and rewards,444,449,2214,-5,-0.22583559168925021,20.05420054200542,20.280036133694672
+country,France,Double points per purchase for higher membership levels,449,332,1781,117,6.569343065693431,25.210555867490175,18.641212801796744
+country,France,Earn and use points across multiple countries,453,530,2213,-77,-3.4794396746497966,20.469950293718934,23.94938996836873
+country,France,Earn more points during special days or hours,368,327,1783,41,2.299495232753786,20.63937184520471,18.339876612450926
+country,France,Earn personalised badges based on your habits,229,327,1333,-98,-7.351837959489872,17.179294823705927,24.5311327831958
+country,France,Extra points when ordering with a reusable cup,272,213,1340,59,4.402985074626866,20.298507462686565,15.895522388059701
+country,France,Get exclusive merchandise on significant member milestones,268,251,1328,17,1.2801204819277108,20.180722891566266,18.90060240963855
+country,France,Get extra points for referring friends and family,398,356,1796,42,2.338530066815145,22.160356347438753,19.821826280623608
+country,France,Get increasingly better birthday gifts at higher membership levels,409,342,1765,67,3.7960339943342776,23.172804532577903,19.376770538243626
+country,France,Get rewarded for trying new items,217,246,1333,-29,-2.175543885971493,16.27906976744186,18.454613653413354
+country,France,Get surprise point boosts on purchases,152,171,884,-19,-2.1493212669683257,17.194570135746606,19.343891402714934
+country,France,"Occasional, exclusive offers for higher membership levels",309,249,1333,60,4.50112528132033,23.1807951987997,18.67966991747937
+country,France,Option to gift points to another member,196,246,1326,-50,-3.770739064856712,14.781297134238311,18.552036199095024
+country,France,Option to gift points to charities,258,299,1325,-41,-3.094339622641509,19.471698113207548,22.566037735849058
+country,France,Physical loyalty card for higher membership levels,142,167,886,-25,-2.8216704288939054,16.02708803611738,18.848758465011286
+country,France,Play in-app games to win points and prizes,240,301,1329,-61,-4.5899172310007526,18.058690744920995,22.648607975921745
+country,France,Points that don't expire when you're an active member,212,242,1325,-30,-2.2641509433962264,16.0,18.264150943396228
+country,France,Unlimited drink customisations one day per month,414,327,1782,87,4.882154882154882,23.232323232323232,18.35016835016835
+country,France,Unlock more perks with higher membership levels,366,474,2213,-108,-4.8802530501581565,16.538635336647086,21.41888838680524
+country,France,Use points at other companies,183,181,883,2,0.22650056625141565,20.724801812004532,20.498301245753115
+country,France,Use points for experiences with other companies,194,297,1338,-103,-7.698056801195814,14.499252615844544,22.19730941704036
+country,France,Use points for personalised drink customisations,285,304,1328,-19,-1.430722891566265,21.460843373493976,22.89156626506024
+country,France,Use points on in-store experiences,204,138,886,66,7.44920993227991,23.024830699774267,15.575620767494355
+country,France,Use points on member-exclusive products,257,247,1329,10,0.7524454477050414,19.337848006019563,18.585402558314524
+country,France,Use points to unlock product discounts,165,160,884,5,0.5656108597285068,18.665158371040725,18.099547511312217
+country,Germany,Ability to convert points from other loyalty programmes,173,182,910,-9,-0.9890109890109889,19.01098901098901,20.0
+country,Germany,Access to member-exclusive food and drink items,200,155,912,45,4.934210526315789,21.929824561403507,16.99561403508772
+country,Germany,Chance to win travel experiences at higher membership levels,162,119,609,43,7.060755336617405,26.60098522167488,19.54022988505747
+country,Germany,Choose your own challenges to earn rewards,39,74,304,-35,-11.513157894736842,12.828947368421053,24.342105263157894
+country,Germany,Create a shared account to combine points and rewards,278,309,1521,-31,-2.0381328073635765,18.277449046679816,20.315581854043394
+country,Germany,Double points per purchase for higher membership levels,314,232,1222,82,6.710310965630114,25.695581014729953,18.985270049099835
+country,Germany,Earn and use points across multiple countries,296,330,1520,-34,-2.236842105263158,19.473684210526315,21.710526315789476
+country,Germany,Earn more points during special days or hours,285,239,1224,46,3.758169934640523,23.284313725490197,19.526143790849673
+country,Germany,Earn personalised badges based on your habits,159,208,914,-49,-5.361050328227571,17.39606126914661,22.75711159737418
+country,Germany,Extra points when ordering with a reusable cup,178,158,918,20,2.178649237472767,19.389978213507625,17.21132897603486
+country,Germany,Get exclusive merchandise on significant member milestones,153,210,912,-57,-6.25,16.776315789473685,23.026315789473685
+country,Germany,Get extra points for referring friends and family,249,284,1230,-35,-2.8455284552845526,20.243902439024392,23.089430894308943
+country,Germany,Get increasingly better birthday gifts at higher membership levels,331,206,1212,125,10.313531353135314,27.31023102310231,16.996699669966997
+country,Germany,Get rewarded for trying new items,142,165,915,-23,-2.5136612021857925,15.519125683060109,18.0327868852459
+country,Germany,Get surprise point boosts on purchases,146,83,607,63,10.378912685337728,24.052718286655683,13.673805601317957
+country,Germany,"Occasional, exclusive offers for higher membership levels",188,163,913,25,2.7382256297918945,20.59145673603505,17.853231106243154
+country,Germany,Option to gift points to another member,143,187,910,-44,-4.835164835164836,15.714285714285714,20.549450549450547
+country,Germany,Option to gift points to charities,184,212,909,-28,-3.08030803080308,20.242024202420243,23.32233223322332
+country,Germany,Physical loyalty card for higher membership levels,94,140,609,-46,-7.55336617405583,15.435139573070607,22.988505747126435
+country,Germany,Play in-app games to win points and prizes,182,255,911,-73,-8.01317233809001,19.978046103183313,27.991218441273325
+country,Germany,Points that don't expire when you're an active member,144,174,910,-30,-3.296703296703297,15.824175824175823,19.12087912087912
+country,Germany,Unlimited drink customisations one day per month,321,225,1223,96,7.849550286181521,26.24693376941946,18.397383483237938
+country,Germany,Unlock more perks with higher membership levels,231,289,1519,-58,-3.818301514154049,15.207373271889402,19.02567478604345
+country,Germany,Use points at other companies,124,121,606,3,0.49504950495049505,20.462046204620464,19.966996699669966
+country,Germany,Use points for experiences with other companies,135,217,917,-82,-8.942202835332607,14.721919302071973,23.66412213740458
+country,Germany,Use points for personalised drink customisations,189,200,911,-11,-1.2074643249176729,20.74643249176729,21.953896816684964
+country,Germany,Use points on in-store experiences,118,113,608,5,0.8223684210526315,19.407894736842106,18.585526315789476
+country,Germany,Use points on member-exclusive products,192,130,912,62,6.798245614035088,21.052631578947366,14.25438596491228
+country,Germany,Use points to unlock product discounts,129,98,607,31,5.107084019769357,21.25205930807249,16.14497528830313
+country,UK,Ability to convert points from other loyalty programmes,229,251,1341,-22,-1.6405667412378822,17.076808351976137,18.71737509321402
+country,UK,Access to member-exclusive food and drink items,321,211,1363,110,8.070432868672047,23.5509904622157,15.480557593543654
+country,UK,Chance to win travel experiences at higher membership levels,256,149,925,107,11.567567567567567,27.675675675675677,16.10810810810811
+country,UK,Choose your own challenges to earn rewards,73,125,455,-52,-11.428571428571429,16.043956043956044,27.472527472527474
+country,UK,Create a shared account to combine points and rewards,471,567,2272,-96,-4.225352112676056,20.7306338028169,24.955985915492956
+country,UK,Double points per purchase for higher membership levels,401,238,1834,163,8.887677208287895,21.864776444929117,12.977099236641221
+country,UK,Earn and use points across multiple countries,311,893,2267,-582,-25.672695191883548,13.718570798411998,39.391265990295544
+country,UK,Earn more points during special days or hours,368,299,1845,69,3.7398373983739837,19.945799457994582,16.205962059620596
+country,UK,Earn personalised badges based on your habits,101,579,1389,-478,-34.41324694024478,7.271418286537077,41.68466522678186
+country,UK,Extra points when ordering with a reusable cup,566,170,1382,396,28.65412445730825,40.95513748191028,12.301013024602025
+country,UK,Get exclusive merchandise on significant member milestones,275,217,1368,58,4.239766081871345,20.10233918128655,15.862573099415206
+country,UK,Get extra points for referring friends and family,163,500,1899,-337,-17.746182201158504,8.583464981569247,26.32964718272775
+country,UK,Get increasingly better birthday gifts at higher membership levels,393,212,1789,181,10.117384013415316,21.967579653437674,11.850195640022358
+country,UK,Get rewarded for trying new items,318,271,1380,47,3.4057971014492754,23.043478260869566,19.63768115942029
+country,UK,Get surprise point boosts on purchases,370,44,898,326,36.30289532293987,41.202672605790646,4.8997772828507795
+country,UK,"Occasional, exclusive offers for higher membership levels",154,223,1370,-69,-5.036496350364963,11.24087591240876,16.277372262773724
+country,UK,Option to gift points to another member,143,256,1351,-113,-8.36417468541821,10.584752035529238,18.948926720947444
+country,UK,Option to gift points to charities,169,333,1344,-164,-12.202380952380953,12.574404761904761,24.776785714285715
+country,UK,Physical loyalty card for higher membership levels,125,258,921,-133,-14.440825190010859,13.572204125950055,28.013029315960914
+country,UK,Play in-app games to win points and prizes,364,388,1363,-24,-1.760821716801174,26.705796038151135,28.46661775495231
+country,UK,Points that don't expire when you're an active member,778,58,1350,720,53.333333333333336,57.62962962962963,4.296296296296296
+country,UK,Unlimited drink customisations one day per month,269,507,1844,-238,-12.906724511930587,14.587852494577005,27.49457700650759
+country,UK,Unlock more perks with higher membership levels,396,266,2269,130,5.7293962097840465,17.45262230057294,11.723226090788893
+country,UK,Use points at other companies,82,245,895,-163,-18.212290502793298,9.162011173184357,27.37430167597765
+country,UK,Use points for experiences with other companies,236,340,1399,-104,-7.433881343817012,16.869192280200142,24.303073624017156
+country,UK,Use points for personalised drink customisations,147,319,1356,-172,-12.684365781710916,10.84070796460177,23.525073746312682
+country,UK,Use points on in-store experiences,139,72,913,67,7.338444687842278,15.224534501642935,7.886089813800658
+country,UK,Use points on member-exclusive products,223,168,1367,55,4.023408924652524,16.313094367227503,12.289685442574982
+country,UK,Use points to unlock product discounts,369,51,901,318,35.294117647058826,40.95449500554939,5.660377358490567
+sb_membership,Gold Member,Ability to convert points from other loyalty programmes,111,97,462,14,3.0303030303030303,24.025974025974026,20.995670995670995
+sb_membership,Gold Member,Access to member-exclusive food and drink items,96,86,467,10,2.141327623126338,20.556745182012847,18.41541755888651
+sb_membership,Gold Member,Chance to win travel experiences at higher membership levels,90,57,313,33,10.543130990415335,28.753993610223645,18.210862619808307
+sb_membership,Gold Member,Choose your own challenges to earn rewards,19,42,155,-23,-14.838709677419354,12.258064516129032,27.09677419354839
+sb_membership,Gold Member,Create a shared account to combine points and rewards,163,189,775,-26,-3.354838709677419,21.032258064516128,24.387096774193548
+sb_membership,Gold Member,Double points per purchase for higher membership levels,186,122,623,64,10.272873194221509,29.85553772070626,19.58266452648475
+sb_membership,Gold Member,Earn and use points across multiple countries,155,178,775,-23,-2.967741935483871,20.0,22.967741935483872
+sb_membership,Gold Member,Earn more points during special days or hours,118,114,627,4,0.6379585326953748,18.819776714513555,18.181818181818183
+sb_membership,Gold Member,Earn personalised badges based on your habits,78,111,470,-33,-7.021276595744681,16.595744680851062,23.617021276595747
+sb_membership,Gold Member,Extra points when ordering with a reusable cup,92,98,468,-6,-1.282051282051282,19.65811965811966,20.94017094017094
+sb_membership,Gold Member,Get exclusive merchandise on significant member milestones,111,101,467,10,2.141327623126338,23.768736616702355,21.627408993576015
+sb_membership,Gold Member,Get extra points for referring friends and family,104,144,634,-40,-6.309148264984227,16.40378548895899,22.71293375394322
+sb_membership,Gold Member,Get increasingly better birthday gifts at higher membership levels,163,110,616,53,8.603896103896105,26.461038961038962,17.857142857142858
+sb_membership,Gold Member,Get rewarded for trying new items,67,83,468,-16,-3.418803418803419,14.316239316239315,17.735042735042736
+sb_membership,Gold Member,Get surprise point boosts on purchases,55,51,308,4,1.2987012987012987,17.857142857142858,16.558441558441558
+sb_membership,Gold Member,"Occasional, exclusive offers for higher membership levels",109,76,467,33,7.066381156316917,23.340471092077088,16.274089935760173
+sb_membership,Gold Member,Option to gift points to another member,72,92,464,-20,-4.310344827586207,15.517241379310345,19.82758620689655
+sb_membership,Gold Member,Option to gift points to charities,66,108,462,-42,-9.090909090909092,14.285714285714285,23.376623376623375
+sb_membership,Gold Member,Physical loyalty card for higher membership levels,50,68,313,-18,-5.7507987220447285,15.974440894568689,21.72523961661342
+sb_membership,Gold Member,Play in-app games to win points and prizes,98,88,465,10,2.1505376344086025,21.0752688172043,18.9247311827957
+sb_membership,Gold Member,Points that don't expire when you're an active member,84,73,464,11,2.3706896551724137,18.103448275862068,15.732758620689655
+sb_membership,Gold Member,Unlimited drink customisations one day per month,131,120,625,11,1.76,20.96,19.2
+sb_membership,Gold Member,Unlock more perks with higher membership levels,165,145,777,20,2.574002574002574,21.235521235521233,18.661518661518663
+sb_membership,Gold Member,Use points at other companies,49,64,308,-15,-4.870129870129871,15.909090909090908,20.77922077922078
+sb_membership,Gold Member,Use points for experiences with other companies,63,95,472,-32,-6.779661016949152,13.347457627118645,20.127118644067796
+sb_membership,Gold Member,Use points for personalised drink customisations,88,108,464,-20,-4.310344827586207,18.96551724137931,23.275862068965516
+sb_membership,Gold Member,Use points on in-store experiences,61,49,311,12,3.858520900321544,19.614147909967848,15.755627009646304
+sb_membership,Gold Member,Use points on member-exclusive products,81,77,466,4,0.8583690987124464,17.381974248927037,16.523605150214593
+sb_membership,Gold Member,Use points to unlock product discounts,74,53,309,21,6.796116504854369,23.948220064724918,17.15210355987055
+sb_membership,Green Member,Ability to convert points from other loyalty programmes,176,204,994,-28,-2.8169014084507045,17.706237424547282,20.52313883299799
+sb_membership,Green Member,Access to member-exclusive food and drink items,252,179,998,73,7.3146292585170345,25.250501002004004,17.935871743486974
+sb_membership,Green Member,Chance to win travel experiences at higher membership levels,191,126,671,65,9.687034277198212,28.46497764530551,18.7779433681073
+sb_membership,Green Member,Choose your own challenges to earn rewards,52,81,333,-29,-8.708708708708707,15.615615615615615,24.324324324324326
+sb_membership,Green Member,Create a shared account to combine points and rewards,302,380,1665,-78,-4.684684684684685,18.13813813813814,22.822822822822822
+sb_membership,Green Member,Double points per purchase for higher membership levels,363,213,1336,150,11.22754491017964,27.17065868263473,15.943113772455089
+sb_membership,Green Member,Earn and use points across multiple countries,330,403,1664,-73,-4.387019230769231,19.831730769230766,24.21875
+sb_membership,Green Member,Earn more points during special days or hours,296,247,1338,49,3.662182361733931,22.122571001494766,18.460388639760836
+sb_membership,Green Member,Earn personalised badges based on your habits,167,256,1006,-89,-8.846918489065606,16.600397614314115,25.44731610337972
+sb_membership,Green Member,Extra points when ordering with a reusable cup,232,170,1004,62,6.175298804780876,23.107569721115535,16.93227091633466
+sb_membership,Green Member,Get exclusive merchandise on significant member milestones,202,190,1001,12,1.1988011988011988,20.17982017982018,18.981018981018984
+sb_membership,Green Member,Get extra points for referring friends and family,242,311,1352,-69,-5.103550295857988,17.899408284023668,23.002958579881657
+sb_membership,Green Member,Get increasingly better birthday gifts at higher membership levels,341,204,1326,137,10.33182503770739,25.716440422322773,15.384615384615385
+sb_membership,Green Member,Get rewarded for trying new items,181,179,1003,2,0.19940179461615154,18.045862412761714,17.846460618145564
+sb_membership,Green Member,Get surprise point boosts on purchases,162,93,663,69,10.407239819004525,24.43438914027149,14.027149321266968
+sb_membership,Green Member,"Occasional, exclusive offers for higher membership levels",220,183,1000,37,3.6999999999999997,22.0,18.3
+sb_membership,Green Member,Option to gift points to another member,120,189,996,-69,-6.927710843373494,12.048192771084338,18.97590361445783
+sb_membership,Green Member,Option to gift points to charities,153,259,995,-106,-10.65326633165829,15.376884422110553,26.030150753768844
+sb_membership,Green Member,Physical loyalty card for higher membership levels,81,172,670,-91,-13.582089552238804,12.08955223880597,25.671641791044774
+sb_membership,Green Member,Play in-app games to win points and prizes,251,218,999,33,3.303303303303303,25.125125125125123,21.82182182182182
+sb_membership,Green Member,Points that don't expire when you're an active member,232,140,996,92,9.236947791164658,23.293172690763054,14.056224899598394
+sb_membership,Green Member,Unlimited drink customisations one day per month,255,308,1338,-53,-3.961136023916293,19.05829596412556,23.019431988041852
+sb_membership,Green Member,Unlock more perks with higher membership levels,316,291,1664,25,1.5024038461538463,18.990384615384613,17.487980769230766
+sb_membership,Green Member,Use points at other companies,114,160,663,-46,-6.93815987933635,17.194570135746606,24.132730015082956
+sb_membership,Green Member,Use points for experiences with other companies,105,238,1007,-133,-13.20754716981132,10.427010923535253,23.634558093346573
+sb_membership,Green Member,Use points for personalised drink customisations,182,234,997,-52,-5.2156469408224675,18.254764292878637,23.470411233701103
+sb_membership,Green Member,Use points on in-store experiences,134,97,667,37,5.547226386806597,20.089955022488756,14.54272863568216
+sb_membership,Green Member,Use points on member-exclusive products,182,175,1000,7,0.7000000000000001,18.2,17.5
+sb_membership,Green Member,Use points to unlock product discounts,168,102,664,66,9.939759036144578,25.301204819277107,15.36144578313253
+sb_membership,Non-Customer,Ability to convert points from other loyalty programmes,160,157,757,3,0.3963011889035667,21.136063408190225,20.739762219286657
+sb_membership,Non-Customer,Access to member-exclusive food and drink items,159,140,763,19,2.490170380078637,20.838794233289644,18.34862385321101
+sb_membership,Non-Customer,Chance to win travel experiences at higher membership levels,135,115,513,20,3.898635477582846,26.31578947368421,22.417153996101362
+sb_membership,Non-Customer,Choose your own challenges to earn rewards,31,68,256,-37,-14.453125,12.109375,26.5625
+sb_membership,Non-Customer,Create a shared account to combine points and rewards,242,260,1273,-18,-1.4139827179890023,19.010212097407695,20.424194815396703
+sb_membership,Non-Customer,Double points per purchase for higher membership levels,210,176,1029,34,3.3041788143828956,20.408163265306122,17.103984450923228
+sb_membership,Non-Customer,Earn and use points across multiple countries,221,414,1270,-193,-15.196850393700787,17.401574803149604,32.59842519685039
+sb_membership,Non-Customer,Earn more points during special days or hours,228,165,1034,63,6.09284332688588,22.05029013539652,15.957446808510639
+sb_membership,Non-Customer,Earn personalised badges based on your habits,108,249,772,-141,-18.264248704663213,13.989637305699482,32.25388601036269
+sb_membership,Non-Customer,Extra points when ordering with a reusable cup,262,99,774,163,21.059431524547804,33.850129198966414,12.790697674418606
+sb_membership,Non-Customer,Get exclusive merchandise on significant member milestones,129,146,764,-17,-2.225130890052356,16.8848167539267,19.10994764397906
+sb_membership,Non-Customer,Get extra points for referring friends and family,169,237,1055,-68,-6.4454976303317535,16.018957345971565,22.464454976303315
+sb_membership,Non-Customer,Get increasingly better birthday gifts at higher membership levels,209,171,1005,38,3.7810945273631837,20.796019900497512,17.01492537313433
+sb_membership,Non-Customer,Get rewarded for trying new items,141,145,772,-4,-0.5181347150259068,18.264248704663213,18.78238341968912
+sb_membership,Non-Customer,Get surprise point boosts on purchases,156,45,506,111,21.936758893280633,30.8300395256917,8.893280632411066
+sb_membership,Non-Customer,"Occasional, exclusive offers for higher membership levels",116,141,768,-25,-3.2552083333333335,15.104166666666666,18.359375
+sb_membership,Non-Customer,Option to gift points to another member,96,140,759,-44,-5.797101449275362,12.648221343873518,18.44532279314888
+sb_membership,Non-Customer,Option to gift points to charities,152,158,753,-6,-0.796812749003984,20.185922974767596,20.98273572377158
+sb_membership,Non-Customer,Physical loyalty card for higher membership levels,84,120,513,-36,-7.017543859649122,16.374269005847953,23.391812865497073
+sb_membership,Non-Customer,Play in-app games to win points and prizes,174,223,761,-49,-6.438896189224705,22.864651773981603,29.303547963206306
+sb_membership,Non-Customer,Points that don't expire when you're an active member,292,91,759,201,26.48221343873518,38.47167325428195,11.989459815546773
+sb_membership,Non-Customer,Unlimited drink customisations one day per month,187,252,1032,-65,-6.2984496124031,18.120155038759687,24.418604651162788
+sb_membership,Non-Customer,Unlock more perks with higher membership levels,179,228,1271,-49,-3.8552321007081036,14.083398898505115,17.938630999213217
+sb_membership,Non-Customer,Use points at other companies,85,89,503,-4,-0.7952286282306162,16.898608349900595,17.693836978131213
+sb_membership,Non-Customer,Use points for experiences with other companies,166,163,777,3,0.3861003861003861,21.364221364221365,20.97812097812098
+sb_membership,Non-Customer,Use points for personalised drink customisations,129,175,763,-46,-6.028833551769332,16.90694626474443,22.93577981651376
+sb_membership,Non-Customer,Use points on in-store experiences,97,67,510,30,5.88235294117647,19.019607843137255,13.137254901960786
+sb_membership,Non-Customer,Use points on member-exclusive products,136,110,766,26,3.3942558746736298,17.75456919060052,14.360313315926893
+sb_membership,Non-Customer,Use points to unlock product discounts,144,52,507,92,18.14595660749507,28.402366863905325,10.256410256410255
+sb_membership,Non-Member,Ability to convert points from other loyalty programmes,226,252,1360,-26,-1.911764705882353,16.61764705882353,18.529411764705884
+sb_membership,Non-Member,Access to member-exclusive food and drink items,340,199,1375,141,10.254545454545456,24.727272727272727,14.472727272727273
+sb_membership,Non-Member,Chance to win travel experiences at higher membership levels,232,160,926,72,7.775377969762419,25.05399568034557,17.278617710583152
+sb_membership,Non-Member,Choose your own challenges to earn rewards,83,111,459,-28,-6.1002178649237475,18.082788671023962,24.18300653594771
+sb_membership,Non-Member,Create a shared account to combine points and rewards,486,496,2294,-10,-0.4359197907585004,21.18570183086312,21.62162162162162
+sb_membership,Non-Member,Double points per purchase for higher membership levels,405,291,1849,114,6.165494862087615,21.903731746890212,15.738236884802594
+sb_membership,Non-Member,Earn and use points across multiple countries,354,758,2291,-404,-17.634220864251418,15.45176778699258,33.085988651243994
+sb_membership,Non-Member,Earn more points during special days or hours,379,339,1853,40,2.1586616297895307,20.4533189422558,18.29465731246627
+sb_membership,Non-Member,Earn personalised badges based on your habits,136,498,1388,-362,-26.0806916426513,9.798270893371757,35.87896253602306
+sb_membership,Non-Member,Extra points when ordering with a reusable cup,430,174,1394,256,18.364418938307033,30.84648493543759,12.48206599713056
+sb_membership,Non-Member,Get exclusive merchandise on significant member milestones,254,241,1376,13,0.944767441860465,18.459302325581394,17.51453488372093
+sb_membership,Non-Member,Get extra points for referring friends and family,295,448,1884,-153,-8.121019108280255,15.658174097664542,23.7791932059448
+sb_membership,Non-Member,Get increasingly better birthday gifts at higher membership levels,420,275,1819,145,7.971412864211105,23.08960967564596,15.118196811434853
+sb_membership,Non-Member,Get rewarded for trying new items,288,275,1385,13,0.9386281588447654,20.794223826714802,19.855595667870034
+sb_membership,Non-Member,Get surprise point boosts on purchases,295,109,912,186,20.394736842105264,32.34649122807017,11.951754385964913
+sb_membership,Non-Member,"Occasional, exclusive offers for higher membership levels",206,235,1381,-29,-2.0999275887038378,14.916727009413469,17.016654598117306
+sb_membership,Non-Member,Option to gift points to another member,194,268,1368,-74,-5.409356725146199,14.181286549707602,19.5906432748538
+sb_membership,Non-Member,Option to gift points to charities,240,319,1368,-79,-5.7748538011695905,17.543859649122805,23.318713450292396
+sb_membership,Non-Member,Physical loyalty card for higher membership levels,146,205,920,-59,-6.41304347826087,15.869565217391305,22.282608695652172
+sb_membership,Non-Member,Play in-app games to win points and prizes,263,415,1378,-152,-11.030478955007258,19.085631349782293,30.11611030478955
+sb_membership,Non-Member,Points that don't expire when you're an active member,526,170,1366,356,26.061493411420205,38.50658857979502,12.445095168374817
+sb_membership,Non-Member,Unlimited drink customisations one day per month,431,379,1854,52,2.8047464940668827,23.2470334412082,20.442286947141316
+sb_membership,Non-Member,Unlock more perks with higher membership levels,333,365,2289,-32,-1.397990388816077,14.547837483617302,15.945827872433377
+sb_membership,Non-Member,Use points at other companies,141,234,910,-93,-10.219780219780219,15.494505494505495,25.71428571428571
+sb_membership,Non-Member,Use points for experiences with other companies,231,358,1398,-127,-9.084406294706723,16.523605150214593,25.608011444921313
+sb_membership,Non-Member,Use points for personalised drink customisations,222,306,1371,-84,-6.12691466083151,16.192560175054705,22.319474835886215
+sb_membership,Non-Member,Use points on in-store experiences,169,110,919,59,6.420021762785637,18.389553862894452,11.969532100108813
+sb_membership,Non-Member,Use points on member-exclusive products,273,183,1376,90,6.540697674418605,19.84011627906977,13.299418604651162
+sb_membership,Non-Member,Use points to unlock product discounts,277,102,912,175,19.188596491228072,30.372807017543856,11.18421052631579

@@ -1,0 +1,21 @@
+# R
+*.rds
+*.RData
+*.Rhistory
+.Rproj.user/
+
+# Python
+__pycache__/
+*.py[cod]
+*.pkl
+*.pyc
+.env
+venv/
+.venv/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Sensitive
+data/Loyalty_research.csv

@@ -1,0 +1,20 @@
+segment_var,segment_val,n_attr,spearman_rho,alignment
+gender,Female,29,0.950246305418719,High alignment
+age_band,45–54,29,0.9423645320197043,High alignment
+sb_membership,Non-Member,29,0.9261083743842362,High alignment
+country,UK,29,0.9246305418719211,High alignment
+gender,Male,29,0.9093596059113299,High alignment
+age_band,35–44,29,0.9088669950738913,High alignment
+age_band,55–64,29,0.902463054187192,High alignment
+sb_membership,Green Member,29,0.8901477832512315,High alignment
+age_band,65+,29,0.8359605911330047,High alignment
+sb_membership,Non-Customer,29,0.8344827586206895,High alignment
+age_band,25–34,29,0.79655172413793085,Moderate alignment
+sb_membership,Gold Member,29,0.7098522167487683,Moderate alignment
+country,Germany,29,0.61871921182266,Moderate alignment
+country,France,29,0.5738916256157633,Some divergence
+gender,Prefer not to say,26,0.42358974358974355,Some divergence
+age_band,18–24,29,0.33940886699507383,Low alignment
+gender,Prefer to self-describe,26,0.09743589743589742,Low alignment
+gender,Non-binary,29,0.09704433497536943,Low alignment
+gender,Agender,23,0.03260869565217391,Low alignment
